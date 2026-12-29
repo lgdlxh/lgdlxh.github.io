@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>李叙翰 · Xuhan Li</title>
+  <meta name="description" content="李叙翰（Xuhan Li）的个人主页：南方科技大学 2026 级 · 树礼书院 · 深圳。数据科学 / 机器学习 / 应用 AI，把真实赛题做成可复现的方案。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐱</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/">李叙翰 · Xuhan Li</a>
+      <nav class="nav">
+        <a href="#projects">项目</a>
+        <a href="#now">正在做</a>
+        <a href="#competitions">竞赛</a>
+        <a href="projects.html">全部项目 →</a>
+        <a href="https://github.com/lgdlxh" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/317836115?v=4" alt="李叙翰的头像：一只站在椅子上的灰白橘猫">
+      <div>
+        <h1>李叙翰 · Xuhan Li</h1>
+        <p class="sub">南方科技大学 2026 级 · 树礼书院 · 深圳</p>
+        <p class="lede">数据科学 / 机器学习 / 应用 AI。喜欢把真实赛题做成「数据 → 建模 → 验证 → 可复现交付」的端到端方案。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://github.com/lgdlxh" target="_blank" rel="noopener">GitHub @lgdlxh</a>
+          <a class="btn" href="mailto:2129210062@qq.com">Email</a>
+          <a class="btn" href="projects.html">全部项目</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="数字">
+      <div class="stats">
+        <div class="stat"><strong>600 / 600</strong><span>GenAI for Good 市政问答</span></div>
+        <div class="stat"><strong>1,886</strong><span>带定位的证据条目</span></div>
+        <div class="stat"><strong>0.8505</strong><span>AMD 安全挑战 Public LB</span></div>
+        <div class="stat"><strong>11 / 11</strong><span>2048 引擎测试通过</span></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>精选项目</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>zindi-genai-for-good-cities</h3>
+          <div class="tags"><span class="tag">Zindi</span><span class="tag">LLM pipeline</span><span class="tag">Evidence QA</span></div>
+          <p>把 188 个源文件（约 1.2 GB）抽成单元格 / 物理页级文本画像，聚成 63 个源包、切成 85 个工作块并行作答，再用结构校验与一致性检查守住证据质量。</p>
+          <div class="result">600/600 题 · 1,886 条证据（3.14 条/题）· 79% 带原文引文 · 149 个源文件</div>
+          <div class="links"><a href="https://github.com/lgdlxh/zindi-genai-for-good-cities" target="_blank" rel="noopener">仓库 →</a></div>
+        </article>
+
+        <article class="card">
+          <h3>zindi-financial-stress-prediction</h3>
+          <div class="tags"><span class="tag">Zindi</span><span class="tag">Probabilistic modeling</span><span class="tag">Case study</span></div>
+          <p>结构 probit 基线 → 有限队列边际概率 → 交易残差修正。本地验证更稳的 CX22 + B38 进入最终锁榜；公开榜噪声大时，坚持用本地验证做选择。</p>
+          <div class="result">Public LB 0.7445 · 队内最高 0.7464（快照第 4）</div>
+          <div class="links"><a href="https://github.com/lgdlxh/zindi-financial-stress-prediction" target="_blank" rel="noopener">仓库 →</a></div>
+        </article>
+
+        <article class="card">
+          <h3>readmit-30</h3>
+          <div class="tags"><span class="tag">Benchmark</span><span class="tag">Healthcare</span><span class="tag">LightGBM</span></div>
+          <p>有限随访资源下的 30 天再入院记录风险分层基准：排除死亡 / 临终关怀、按患者隔离 60/20/20、固定容量 Top-K，并提供任务 / 数据 / 基线三件套。</p>
+          <div class="result">AUPRC 0.2181 · Recall@10% 0.2228 · Brier Skill 0.0407 · Release v1.0</div>
+          <div class="links"><a href="https://github.com/lgdlxh/readmit-30" target="_blank" rel="noopener">仓库 →</a><a href="https://github.com/lgdlxh/readmit-30/releases/tag/v1.0" target="_blank" rel="noopener">Release v1.0 →</a></div>
+        </article>
+
+        <article class="card">
+          <h3>2048-minimal</h3>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Game</span><span class="tag">GitHub Pages</span></div>
+          <p>纯前端、离线可玩的极简 2048：键盘 / WASD 与手机滑动操作、方块动画、localStorage 最高分、达到 2048 后继续挑战。11 项引擎单元测试全部通过。</p>
+          <div class="result">在线试玩：lgdlxh.github.io/2048-minimal</div>
+          <div class="links"><a href="https://github.com/lgdlxh/2048-minimal" target="_blank" rel="noopener">仓库 →</a><a href="https://lgdlxh.github.io/2048-minimal/" target="_blank" rel="noopener">在线试玩 →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="now">
+      <h2>正在做</h2>
+      <ul class="todo">
+        <li><b>AMD · Physical AI Safety</b> 机器人周围安全风险：3 动作 × 3 时域的 9 个概率；深度图 / 遥测特征 + 树模型与 CNN 集成，Public LB <strong>0.8505</strong>（进行中）。</li>
+        <li><b>Zindi · TelcoRetrieve</b> 3GPP Rel-19 规范检索问答：文档键过滤 + BM25 + reranker + 证据压缩 + Gemma 3n E4B；Public Score <strong>0.9281</strong>，公开 100 题 <strong>97%</strong>（进行中）。</li>
+        <li><b>天池 · CAD2BIM</b> 从 DXF 图纸自动重建建筑 IFC 模型，八类构件等权；线上 <strong>80.44</strong>（进行中）。</li>
+        <li><b>天池 · PNG2SVG</b> 工程图纸 PNG → 语义 SVG；线上 <strong>72.62</strong>，第 <strong>78</strong> 名（进行中）。</li>
+      </ul>
+      <p class="muted" style="margin-top:12px;font-size:.86rem">进行中的比赛只记录方法摘要与成绩，不公开代码、数据与提交文件。</p>
+    </section>
+
+    <section id="competitions">
+      <h2>数据竞赛</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>赛事</th><th>主办 / 平台</th><th>做了什么</th><th>结果</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>AMD Global Physical AI · Behavioral Safety</td><td>AMD · Zindi</td><td>行为安全九目标风险预测</td><td>Public LB <strong>0.8505</strong>（进行中）</td></tr>
+            <tr><td><a href="https://zindi.world/competitions/GenAI-for-Good-Challenge" target="_blank" rel="noopener">GenAI for Good: Cities</a></td><td>IEEE HT × UNDP · Zindi</td><td>市政问答 + 证据定位</td><td>600/600 题 · 1,886 条证据</td></tr>
+            <tr><td>Financial Stress Prediction</td><td>Zindi</td><td>财务压力概率预测</td><td>Public LB 0.7445 · 队内最高 0.7464</td></tr>
+            <tr><td><a href="https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge" target="_blank" rel="noopener">TelcoRetrieve</a></td><td>ITU × GSMA · Zindi</td><td>3GPP 规范检索问答</td><td>Score <strong>0.9281</strong> · 公开 100 题 <strong>97%</strong>（进行中）</td></tr>
+            <tr><td>AI4E 2026 · CAD2BIM</td><td>天池 · 国际工程智能大赛</td><td>DXF → IFC 建筑模型重建</td><td>线上 <strong>80.44</strong>（进行中）</td></tr>
+            <tr><td>AI4E 2026 · PNG2SVG</td><td>天池 · 国际工程智能大赛</td><td>图纸 PNG → 语义 SVG</td><td>线上 <strong>72.62</strong> · 第 78 名（进行中）</td></tr>
+            <tr><td><a href="https://github.com/lgdlxh/readmit-30" target="_blank" rel="noopener">自主数据科学竞赛 · READMIT-30</a></td><td>和鲸 · 清华李国良教授团队</td><td>30 天再入院风险分层基准</td><td>任务 / 数据 / 基线三件套 · 已交付</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:10px;font-size:.86rem">完整方法摘要见 <a href="https://github.com/lgdlxh/ai-competitions" target="_blank" rel="noopener">ai-competitions</a> 仓库。</p>
+    </section>
+
+    <section id="contact">
+      <h2>联系</h2>
+      <p>Email: <a href="mailto:2129210062@qq.com">2129210062@qq.com</a><br>
+      GitHub: <a href="https://github.com/lgdlxh" target="_blank" rel="noopener">@lgdlxh</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 李叙翰 · Xuhan Li</span>
+      <span>把真实赛题做成可复现的东西。</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>全部项目 · 李叙翰 Xuhan Li</title>
+  <meta name="description" content="李叙翰（Xuhan Li）的项目列表：Zindi / 天池竞赛、READMIT-30 基准、2048-minimal 小游戏。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐱</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/">李叙翰 · Xuhan Li</a>
+      <nav class="nav">
+        <a href="/#projects">精选项目</a>
+        <a href="/#now">正在做</a>
+        <a href="/#competitions">竞赛</a>
+        <a href="projects.html">全部项目</a>
+        <a href="https://github.com/lgdlxh" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>全部项目</h1>
+      <p class="muted">一个仓库做一件事；能公开的放代码，进行中的比赛只写方法摘要与成绩。</p>
+    </div>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/zindi-genai-for-good-cities" target="_blank" rel="noopener">zindi-genai-for-good-cities</a></h2>
+      <div class="meta">Zindi · GenAI for Good: Cities Edition（IEEE Humanitarian Technologies × UNDP） · 2026-11 → 2026-12 · Python</div>
+      <p>600 道市政问答的检索、作答与证据定位流水线。把 188 个源文件（约 1.2 GB）抽成单元格 / 物理页级的文本画像，按完全相同的 <code>Source_IDs</code> 聚成 63 个源包，再切成 85 个工作块并行作答。</p>
+      <ul>
+        <li>最终提交覆盖 <strong>600/600 题</strong>，<strong>1,886 条证据</strong>（平均 3.14 条/题，79% 带原文引文），引用 <strong>149 个源文件</strong>，0 题存在无证据数字。</li>
+        <li>流水线：<code>prepare → build_packets → build_chunks → build_tasks → assemble</code>；自检：<code>qa_check / check_submission / check_consistency / build_evidence</code>。</li>
+        <li>官方数据与答案不随仓库分发；脚本用 <code>GENAI_DATA_DIR</code> 指向本地数据目录。</li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/zindi-genai-for-good-cities" target="_blank" rel="noopener">GitHub 仓库 →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/zindi-financial-stress-prediction" target="_blank" rel="noopener">zindi-financial-stress-prediction</a></h2>
+      <div class="meta">Zindi · Financial Stress Prediction · 2026-12 · Markdown / case study</div>
+      <p>财务压力概率预测的赛后复盘：结构 probit 基线 → 有限队列边际概率 → 交易残差修正。</p>
+      <ul>
+        <li>Personal Public LB <strong>0.7445</strong>；队内最高 <strong>0.7464</strong>（公开榜快照第 4）。</li>
+        <li>最终锁榜提交选本地验证更稳的 CX22 + B38；记录了规则陷阱（raw 概率、不得阈值截断、代码审查）。</li>
+        <li>原工作目录已不在本机，因此仓库是「方法复盘版」，不含原始代码与官方数据。</li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/zindi-financial-stress-prediction" target="_blank" rel="noopener">GitHub 仓库 →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/readmit-30" target="_blank" rel="noopener">readmit-30</a></h2>
+      <div class="meta">自主数据科学系统生态共建计划（和鲸 · 清华大学数据库组李国良教授团队） · 2026-12 · Python</div>
+      <p>有限随访资源下的糖尿病住院患者 30 天再入院记录风险分层基准：任务定义包（A）+ 数据集资源包（B）+ 解决方案基准包（C）。</p>
+      <ul>
+        <li>UCI 101,766 次就诊 → 排除死亡 / 临终关怀 2,423 条 → 99,343 次就诊、69,990 名患者；按患者分组 60/20/20、零重叠。</li>
+        <li>44 个允许字段；<code>race / gender / age</code> 仅作审计不入模；测试集 20,076 次就诊、2,352 事件、容量 K=2,008。</li>
+        <li>LightGBM + Platt 基线：AUPRC <strong>0.2181</strong>（95% CI 0.2012–0.2376）、Recall@10% <strong>0.2228</strong>、Brier Skill <strong>0.0407</strong>；<a href="https://github.com/lgdlxh/readmit-30/releases/tag/v1.0" target="_blank" rel="noopener">Release v1.0</a> 附带三件套 zip。</li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/readmit-30" target="_blank" rel="noopener">GitHub 仓库 →</a><a href="https://github.com/lgdlxh/readmit-30/releases/tag/v1.0" target="_blank" rel="noopener">Release v1.0 →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/ai-competitions" target="_blank" rel="noopener">ai-competitions</a></h2>
+      <div class="meta">Zindi · 天池 · 和鲸 · Markdown</div>
+      <p>竞赛战绩总表与方法复盘：AMD Physical AI、TelcoRetrieve、CAD2BIM、PNG2SVG 的方法摘要与成绩，以及已完赛项目的可复现链接。</p>
+      <ul>
+        <li>进行中的比赛只记录方法摘要与成绩，不公开代码、数据与提交文件。</li>
+        <li>汇总了 Zindi / 天池 / 和鲸共 6 项竞赛 + 1 个基准项目。</li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/ai-competitions" target="_blank" rel="noopener">GitHub 仓库 →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/2048-minimal" target="_blank" rel="noopener">2048-minimal</a></h2>
+      <div class="meta">Vanilla JavaScript · GitHub Pages</div>
+      <p>无需安装、无需联网的极简 2048 小游戏：暖白纸感配色、方块动画、localStorage 最高分、达成 2048 后继续挑战、键盘 / WASD / 手机滑动。</p>
+      <ul>
+        <li>11/11 引擎单元测试通过；桌面与手机响应式。</li>
+        <li>在线试玩：<a href="https://lgdlxh.github.io/2048-minimal/" target="_blank" rel="noopener">lgdlxh.github.io/2048-minimal/</a></li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/2048-minimal" target="_blank" rel="noopener">GitHub 仓库 →</a><a href="https://lgdlxh.github.io/2048-minimal/" target="_blank" rel="noopener">在线试玩 →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/lgdlxh" target="_blank" rel="noopener">lgdlxh</a></h2>
+      <div class="meta">GitHub profile README</div>
+      <p>这个账号的主页说明：账号地图、正在做、竞赛战绩、常用工具与联系方式。</p>
+      <div class="links"><a href="https://github.com/lgdlxh/lgdlxh" target="_blank" rel="noopener">GitHub 仓库 →</a></div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 李叙翰 · Xuhan Li</span>
+      <span><a href="/">返回主页</a></span>
+    </div>
+  </footer>
+</body>
+</html>
