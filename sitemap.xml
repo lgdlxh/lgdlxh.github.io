@@ -1,15 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lgdlxh.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lgdlxh.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgdlxh.github.io/en/"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://lgdlxh.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lgdlxh.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgdlxh.github.io/en/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://lgdlxh.github.io/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lgdlxh.github.io/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgdlxh.github.io/en/projects.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lgdlxh.github.io/en/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lgdlxh.github.io/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgdlxh.github.io/en/projects.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

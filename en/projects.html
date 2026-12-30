@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Projects · Xuhan Li</title>
+  <meta name="description" content="Projects by Xuhan Li (李叙翰): Zindi / Tianchi competitions, the READMIT-30 benchmark, and the 2048-minimal game.">
+  <link rel="canonical" href="https://lgdlxh.github.io/en/projects.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://lgdlxh.github.io/projects.html">
+  <link rel="alternate" hreflang="en" href="https://lgdlxh.github.io/en/projects.html">
+  <link rel="alternate" hreflang="x-default" href="https://lgdlxh.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xuhan Li · 李叙翰">
+  <meta property="og:title" content="All Projects · Xuhan Li">
+  <meta property="og:description" content="Complete project list: Zindi / Tianchi competitions, READMIT-30 benchmark, and 2048-minimal game.">
+  <meta property="og:url" content="https://lgdlxh.github.io/en/projects.html">
+  <meta property="og:image" content="https://lgdlxh.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="All Projects · Xuhan Li">
+  <meta name="twitter:description" content="Complete project list: Zindi / Tianchi competitions, READMIT-30 benchmark, and 2048-minimal game.">
+  <meta name="twitter:image" content="https://lgdlxh.github.io/assets/og.png">
+  <meta name="theme-color" content="#f7f6f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1214" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/en/">Xuhan Li · 李叙翰</a>
+      <nav class="nav">
+        <a href="/en/#projects">Featured projects</a>
+        <a href="/en/#now">Now</a>
+        <a href="/en/#competitions">Competitions</a>
+        <a href="projects.html">All projects</a>
+        <a href="https://github.com/lgdlxh" target="_blank" rel="noopener">GitHub</a>
+        <a href="/projects.html" lang="zh-CN">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>All Projects</h1>
+      <p class="muted">One repository per project; publish code when it can be public, and keep only method summaries and scores for ongoing competitions.</p>
+    </div>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/zindi-genai-for-good-cities" target="_blank" rel="noopener">zindi-genai-for-good-cities</a></h2>
+      <div class="meta">Zindi · GenAI for Good: Cities Edition (IEEE Humanitarian Technologies × UNDP) · 2026-11 → 2026-12 · Python</div>
+      <p>A retrieval, answering, and evidence-grounding pipeline for 600 municipal questions. I profiled 188 source files (~1.2 GB) at cell / physical-page level, grouped questions with identical <code>Source_IDs</code> into 63 source packets, and split them into 85 work chunks for parallel answering.</p>
+      <ul>
+        <li>Final submission covers <strong>600/600 questions</strong>, with <strong>1,886 evidence rows</strong> (3.14 per question, 79% with verbatim quotations), <strong>149 source files</strong> cited, and 0 questions with unsupported numbers.</li>
+        <li>Pipeline: <code>prepare → build_packets → build_chunks → build_tasks → assemble</code>; QA: <code>qa_check / check_submission / check_consistency / build_evidence</code>.</li>
+        <li>Official data and answers are not distributed; scripts read from a local data directory via <code>GENAI_DATA_DIR</code>.</li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/zindi-genai-for-good-cities" target="_blank" rel="noopener">GitHub repository →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/zindi-financial-stress-prediction" target="_blank" rel="noopener">zindi-financial-stress-prediction</a></h2>
+      <div class="meta">Zindi · Financial Stress Prediction · 2026-12 · Markdown / case study</div>
+      <p>A post-competition case study on financial-stress probability prediction: structural probit baseline → finite-cohort marginal probability → transaction residual correction.</p>
+      <ul>
+        <li>Personal Public LB <strong>0.7445</strong>; team best <strong>0.7464</strong> (public leaderboard #4 snapshot).</li>
+        <li>Final locked submissions chose the locally more stable CX22 + B38 pair; documents the rule traps (raw probabilities, no threshold clipping, code review).</li>
+        <li>The original working directory is no longer on the machine, so the repository is a methods case study without original code or official data.</li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/zindi-financial-stress-prediction" target="_blank" rel="noopener">GitHub repository →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/readmit-30" target="_blank" rel="noopener">readmit-30</a></h2>
+      <div class="meta">Autonomous Data Science System Ecosystem Co-building Program (Heywhale · Tsinghua University Database Group, Prof. Guoliang Li's team) · 2026-12 · Python</div>
+      <p>A benchmark for 30-day readmission risk stratification of diabetic inpatients under limited follow-up capacity: task definition package (A) + dataset resource package (B) + solution baseline package (C).</p>
+      <ul>
+        <li>UCI 101,766 encounters → exclude 2,423 death / hospice discharges → 99,343 encounters, 69,990 patients; patient-grouped 60/20/20 split with zero overlap.</li>
+        <li>44 allowed fields; <code>race / gender / age</code> are audit-only and never model inputs; test set: 20,076 encounters, 2,352 events, capacity K = 2,008.</li>
+        <li>LightGBM + Platt baseline: AUPRC <strong>0.2181</strong> (95% CI 0.2012–0.2376), Recall@10% <strong>0.2228</strong>, Brier Skill <strong>0.0407</strong>; <a href="https://github.com/lgdlxh/readmit-30/releases/tag/v1.0" target="_blank" rel="noopener">Release v1.0</a> ships the three packages as zips.</li>
+      </ul>
+      <figure class="figure">
+        <img src="../assets/readmit-30-metrics.png" alt="READMIT-30 baseline model comparison chart" loading="lazy">
+        <figcaption>Baseline comparison: AUPRC / AUROC / Brier Skill / Recall@10%</figcaption>
+      </figure>
+      <div class="links"><a href="https://github.com/lgdlxh/readmit-30" target="_blank" rel="noopener">GitHub repository →</a><a href="https://github.com/lgdlxh/readmit-30/releases/tag/v1.0" target="_blank" rel="noopener">Release v1.0 →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/ai-competitions" target="_blank" rel="noopener">ai-competitions</a></h2>
+      <div class="meta">Zindi · Tianchi · Heywhale · Markdown</div>
+      <p>Competition results and method notes: method summaries and scores for AMD Physical AI, TelcoRetrieve, CAD2BIM, and PNG2SVG, plus reproducible links for finished projects.</p>
+      <ul>
+        <li>Ongoing competitions are documented as method + score only; no code, data, or submission files are published.</li>
+        <li>Summarizes 6 competitions and 1 benchmark project across Zindi / Tianchi / Heywhale.</li>
+        <li>Includes a result-metadata table that explicitly marks which ranks and baselines are recorded and which are not.</li>
+      </ul>
+      <div class="links"><a href="https://github.com/lgdlxh/ai-competitions" target="_blank" rel="noopener">GitHub repository →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/2048-minimal" target="_blank" rel="noopener">2048-minimal</a></h2>
+      <div class="meta">Vanilla JavaScript · GitHub Pages</div>
+      <p>A minimal 2048 game that needs no install and no network: warm paper-like palette, tile animations, localStorage best score, continued play after 2048, and keyboard / WASD / touch controls.</p>
+      <ul>
+        <li>11/11 engine unit tests pass, with a GitHub Actions workflow and dynamic CI badge; responsive on desktop and mobile.</li>
+        <li>Play online: <a href="https://lgdlxh.github.io/2048-minimal/" target="_blank" rel="noopener">lgdlxh.github.io/2048-minimal/</a></li>
+      </ul>
+      <figure class="figure">
+        <img src="../assets/2048-minimal.png" alt="Screenshot of the 2048-minimal game" loading="lazy">
+        <figcaption>Initial screen · pure front-end, playable offline</figcaption>
+      </figure>
+      <div class="links"><a href="https://github.com/lgdlxh/2048-minimal" target="_blank" rel="noopener">GitHub repository →</a><a href="https://lgdlxh.github.io/2048-minimal/" target="_blank" rel="noopener">Play online →</a></div>
+    </article>
+
+    <article class="project">
+      <h2><a href="https://github.com/lgdlxh/lgdlxh" target="_blank" rel="noopener">lgdlxh</a></h2>
+      <div class="meta">GitHub profile README · English / 简体中文</div>
+      <p>The profile README for this account: a custom banner, featured projects, an experiment highlight from READMIT-30, competition results, current directions, tech stack, and contact.</p>
+      <div class="links"><a href="https://github.com/lgdlxh/lgdlxh" target="_blank" rel="noopener">GitHub repository →</a></div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Xuhan Li · 李叙翰 · Updated 2026-12-30</span>
+      <span><a href="/en/">Back to home</a></span>
+    </div>
+  </footer>
+</body>
+</html>
